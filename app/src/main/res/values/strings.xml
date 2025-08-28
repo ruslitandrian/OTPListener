@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OTP 監聽器</string>
+    
+    <!-- 主界面 -->
+    <string name="service_status_running">服務狀態：運行中</string>
+    <string name="service_status_stopped">服務狀態：已停止</string>
+    <string name="start_service">開始服務</string>
+    <string name="stop_service">停止服務</string>
+    <string name="permission_settings">權限設置</string>
+    <string name="clear_history">清除歷史</string>
+    <string name="test_otp">測試 OTP</string>
+    
+    <!-- 統計信息 -->
+    <string name="otp_count">已接收 OTP：%d 個</string>
+    <string name="otp_history">OTP 歷史記錄</string>
+    <string name="empty_history">暫無 OTP 記錄\n\n當收到包含驗證碼的簡訊時，會自動顯示在這裡</string>
+    
+    <!-- 通知 -->
+    <string name="notification_title">收到新的 OTP 驗證碼</string>
+    <string name="notification_content" formatted="false">%s - 來自 %s</string>
+    <string name="notification_service_title">OTP 監聽器運行中</string>
+    <string name="notification_service_content">正在監聽簡訊中的 OTP 驗證碼</string>
+    <string name="notification_channel_name">OTP 監聽服務</string>
+    <string name="notification_channel_description">用於顯示接收到的 OTP 驗證碼</string>
+    
+    <!-- 動作 -->
+    <string name="action_copy">複製</string>
+    <string name="action_mark_used">標記已使用</string>
+    <string name="otp_copied">OTP %s 已複製到剪貼板</string>
+    <string name="otp_marked_used">OTP %s 已標記為已使用</string>
+    
+    <!-- 權限相關 -->
+    <string name="permission_required">需要權限</string>
+    <string name="permission_sms_required">需要簡訊權限才能監聽 OTP，請在設置中手動授權</string>
+    <string name="permission_notification_required">需要通知權限才能顯示 OTP 通知</string>
+    <string name="permission_denied">權限被拒絕</string>
+    <string name="permission_granted">權限已授予</string>
+    
+    <!-- OTP 相關 -->
+    <string name="otp_confidence_high">高</string>
+    <string name="otp_confidence_medium">中</string>
+    <string name="otp_confidence_low">低</string>
+    <string name="otp_confidence_very_low">很低</string>
+    <string name="otp_expired">已過期</string>
+    <string name="otp_used">已使用</string>
+    <string name="otp_remaining_time">剩餘 %ds</string>
+    <string name="otp_sender">發送者：</string>
+    <string name="otp_confidence">置信度: %s</string>
+    
+    <!-- 錯誤信息 -->
+    <string name="error_service_start_failed">啟動 OTP 服務失敗</string>
+    <string name="error_no_otp_found">未在簡訊中找到 OTP</string>
+    <string name="error_permission_denied">權限被拒絕，無法監聽簡訊</string>
+    
+    <!-- 設置 -->
+    <string name="settings_title">設置</string>
+    <string name="settings_auto_copy">自動複製 OTP</string>
+    <string name="settings_auto_copy_summary">收到 OTP 時自動複製到剪貼板</string>
+    <string name="settings_notification">顯示通知</string>
+    <string name="settings_notification_summary">收到 OTP 時顯示通知</string>
+    <string name="settings_vibrate">震動提醒</string>
+    <string name="settings_vibrate_summary">收到 OTP 時震動提醒</string>
+    
+    <!-- 關於 -->
+    <string name="about_title">關於</string>
+    <string name="about_version">版本 1.0</string>
+    <string name="about_description">OTP 監聽器是一個自動監聽和提取簡訊中 OTP 驗證碼的應用程式。</string>
+    <string name="about_developer">開發者：吳建華</string>
+    
+    <!-- 測試 -->
+    <string name="test_otp_message">測試驗證碼：%s，請在5分鐘內使用。</string>
+    <string name="test_sender">測試銀行</string>
+</resources>

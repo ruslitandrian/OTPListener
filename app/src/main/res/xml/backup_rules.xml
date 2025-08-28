@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- 排除敏感的 OTP 相關數據 -->
+    <exclude domain="database" />
+    <exclude domain="sharedpref" path="otp_preferences.xml" />
+    <exclude domain="external" path="otp_logs" />
+</full-backup-content>
